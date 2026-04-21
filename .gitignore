@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data - never commit data to Git
+data/
+*.csv
+*.parquet
+*.json
+!data/.gitkeep
+
+# Secrets - NEVER commit
+.env
+*.pem
+.aws/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
